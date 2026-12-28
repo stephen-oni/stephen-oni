@@ -5,9 +5,6 @@ I'm a **Cloud & Network Infrastructure Engineer** and fourth-year Electrical & E
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stephen-omololu)
 [![Email](https://img.shields.io/badge/stephen.oni.67%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:stephen.oni.67@gmail.com)
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Gmail](https://shields.io)](mailto:stephen.oni.67@gmail.com)
-[![Portfolio](https://shields.io)](https://mytunnel.org)
 
 ---
 
