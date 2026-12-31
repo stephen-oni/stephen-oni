@@ -86,7 +86,4 @@ I'm a **Cloud & Network Infrastructure Engineer** and an Electrical & Electronic
 
 ### Activities
 
-<p>
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=stephen-oni&show_icons=true&include_all_commits=true&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=stephen-oni&layout=donut&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="Languages Pie Chart" />
-</p>
+
