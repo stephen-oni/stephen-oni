@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1000&color=58A6FF&vCenter=true&repeat=false&width=440&height=45&lines=Hi%2C+I'm+Stephen+Oni+%F0%9F%91%8B)](https://github.com/stephen-oni)
 
-I'm a **Cloud & Network Infrastructure Engineer** and fourth-year Electrical & Electronics Engineering undergraduate at the **University of Ilorin, Nigeria**. Whether I'm configuring enterprise routers and switches at **Huawei** or automating servers in the cloud, I focus on building networks and infrastructure that stay fast, secure, and reliable without manual guesswork.
+I'm a **Cloud & Network Infrastructure Engineer** and an Electrical & Electronics Engineering undergraduate at the **University of Ilorin, Nigeria**. Whether I'm configuring or automating servers in the cloud or on-prem, I focus on building networks and infrastructure that stay fast, secure, and reliable without manual guesswork.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stephen-omololu)
 [![Email](https://img.shields.io/badge/stephen.oni.67%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:stephen.oni.67@gmail.com)
@@ -29,7 +29,7 @@ I'm a **Cloud & Network Infrastructure Engineer** and fourth-year Electrical & E
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 
-**Code, Monitoring & Anomaly Detection:**<br>
+**Code, Monitoring & ML:**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
@@ -41,7 +41,7 @@ I'm a **Cloud & Network Infrastructure Engineer** and fourth-year Electrical & E
 
 ---
 
-### Featured Projects
+### My Projects
 
 <table width="100%">
   <tr>
@@ -84,11 +84,9 @@ I'm a **Cloud & Network Infrastructure Engineer** and fourth-year Electrical & E
 
 ---
 
-### Activity & Languages
+### Activities
 
 <p>
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=stephen-oni&show_icons=true&include_all_commits=true&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="GitHub Stats" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=stephen-oni&layout=donut&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="Languages Pie Chart" />
 </p>
-
-[![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=stephen-oni&theme=github-compact&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&border_color=30363d)](https://github.com/stephen-oni)
