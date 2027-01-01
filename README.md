@@ -1,10 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1000&color=58A6FF&vCenter=true&repeat=false&width=440&height=45&lines=Hi%2C+I'm+Stephen+Oni+%F0%9F%91%8B)](https://github.com/stephen-oni)
 
-I'm a **Cloud and Network Infrastructure Engineer** in Nigeria. My degree is Electrical and Electronics Engineering at the **University of Ilorin**.
-
-Most of my current Kubernetes work lives in `stenox-webhook-inspector`. It runs FastAPI and React on Amazon EKS. Terraform Cloud builds the VPC, EKS cluster, RDS instance, and Helm releases. I don't run manual `kubectl apply` commands. Installed charts pin External Secrets `0.9.18` and Ingress-NGINX `4.10.1`. Argo CD reconciles the cluster. GitHub Actions signs in with OIDC and commits SHA-tagged images to `k8s/dev/kustomization.yaml`. From there, Argo CD watches `k8s/dev` with `prune` and `selfHeal` turned on.
-
-Half the job is fixing what broke after push. In `neurogrid-devsecops-platform`, port 22 stays shut and Ansible runs over SSM. Commit `430f548` swapped `mysql.connector` for `pymysql` and `PooledDB` inside `backend/app.py`. A `split('://')[1]` guard strips stray URL prefixes from `raw_db_host`. Earlier, a duplicate Docker apt package clashed with `containerd`. Commit `90c1d6b` ripped it out. `ProxyFix(x_for=2)` keeps client IPs intact behind CloudFront and the ALB. Outside AWS, I lab AR2220 routers and S5700 switches in Huawei eNSP.
+I'm a **Cloud and Network Infrastructure Engineer** based in Nigeria, currently studying Electrical and Electronics Engineering degree at the **University of Ilorin**. I build automated cloud infrastructure on AWS and run networking labs on emulators. Most of my cloud work deploys multi-tier apps using Kubernetes through GitOps, and my EC2 servers stay closed to SSH. The projects below cover the actual configs and the bugs I hit along the way.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stephen-omololu)
 [![Email](https://img.shields.io/badge/stephen.oni.67%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:stephen.oni.67@gmail.com)
